@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafereria Premium | A arte em cada xícara</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/hero.css">
+    <link rel="stylesheet" href="./css/sections.css">
+    <link rel="stylesheet" href="./css/footer.css">
+    <link rel="stylesheet" href="./css/cart.css">
+
+</head>
+<body>
+    <header class="header" id="header">
+        <nav class="nav-bar">
+            <a href="#home" class="logo">Café Premium<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#depoimentos">Avaliações</a></li>
+            </ul>
+
+            <div class="cart-icon-container" id="cart-icon-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                <span class="cart-counter" id="cart-counter">0</span>
+            </div>
+
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>A verdadeira arte<br>em cada xícara</h1>
+                <p>Grãos selecionados, torra perfeita e um ambiente inesquecível. Desperte seus sentidos com a nossa paixão por café.</p>
+
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn-primary">Ver menu</a>
+                    <a href="#sobre" class="btn-secondary">Nossa História</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section hidden" id="sobre">
+            <div class="about-container">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?q=80&w=800&auto=format&fit=crop" alt="Barista preparando café artesanal com muito cuidado">
+                </div>
+
+                <div class="about-text">
+                    <h2>A Arte do Encontro</h2>
+                    <p>Desde 2026, viajamos o mundo em busca dos melhores grãos para trazer uma experiência única para a sua xícara. Nossa paixão vai muito além do café, é sobre os momentos inesquecíveis que ele ajuda a criar.</p>
+                    <p>Cada detalhe da nossa cafeteria foi pensado para ser o seu refúgio no meio da cidade. Um ambiente onde o aroma de grãos recém-torrados se mistura com boas conversas, livros e novas ideias.</p>
+
+                    <a href="#contato" class="btn-primary">Conheça o Espaço</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu-section" id="menu">
+            <div class="section-header">
+                <h2>Nosso Menu Especial</h2>
+                <p>Descubra os sabores que conquistaram nossos clientes.</p>
+            </div>
+            
+            <div class="menu-grid">
+                <article class="menu-item hidden">
+                    <img src="https://images.unsplash.com/photo-1510061164670-658b417e3cd9?q=80&w=600&auto=format&fit=crop" alt="Espresso Elegance">
+                    <div class="item-info">
+                        <h3>Espresso Elegance</h3>
+                        <p>Grãos 100% arábica com notas de chocolate amargo e avelã.</p>
+                        <span class="price">R$ 12,00</span>
+                        <button class="btn-add-cart" data-id="1" data-name="Espresso Elegance" data-price="12.00">Adicionar</button>
+                    </div>
+                </article>
+
+                <article class="menu-item hidden">
+                    <img src="https://images.unsplash.com/photo-1558401404-ca878345c086?q=80&w=600&auto=format&fit=crop" alt="Mocha Trufado">
+                    <div class="item-info">
+                        <h3>Mocha Trufado</h3>
+                        <p>Espresso duplo, leite cremoso e nossa exclusiva calda de cacau 70%.</p>
+                        <span class="price">R$ 22,00</span>
+                        <button class="btn-add-cart" data-id="2" data-name="Mocha Trufado" data-price="22.00">Adicionar</button>
+                    </div>
+                </article>
+
+                <article class="menu-item hidden">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?q=80&w=600&auto=format&fit=crop" alt="Iced Latte Caramelo">
+                    <div class="item-info">
+                        <h3>Iced Latte Caramelo</h3>
+                        <p>Refrescante e doce na medida certa, servido com gelo e caramelo salgado.</p>
+                        <span class="price">R$ 19,00</span>
+                        <button class="btn-add-cart" data-id="3" data-name="Iced Latte Caramelo" data-price="19.00">Adicionar</button>
+                    </div>
+                </article>
+
+                <article class="menu-item hidden">
+                    <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?q=80&w=600&auto=format&fit=crop" alt="Cappuccino Cremoso">
+                    <div class="item-info">
+                        <h3>Cappuccino Cremoso</h3>
+                        <p>Equilíbrio perfeito entre nosso espresso, leite vaporizado e uma nuvem de espuma.</p>
+                        <span class="price">R$ 18,00</span>
+                        <button class="btn-add-cart" data-id="4" data-name="Cappuccino Cremoso" data-price="18.00">Adicionar</button>
+                    </div>
+                </article>
+            </div>
+
+        </section>
+
+        <section class="testimonials-section hidden" id="depoimentos">
+            <div class="section-header">
+                <h2 style="color: var(--color-text-light);">A Voz de Quem Nos Visita</h2>
+                <p style="color: #e0d8d0;">A experiência de quem vive a nossa paixão diariamente.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"O melhor Espresso Elegance da cidade. O ambiente é perfeito para trabalhar ou ler um bom livro ao fim da tarde."</p>
+                    <span class="author">- Mariana Silva</span>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Atendimento impecável e o Mocha Trufado é uma verdadeira obra de arte. Recomendo de olhos fechados!"</p>
+                    <span class="author">- João Pedro Almeida</span>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Fiquei impressionada com a qualidade dos grãos. Um verdadeiro refúgio para quem aprecia um café premium e um espaço acolhedor."</p>
+                    <span class="author">- Carolina Mendes</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contato">
+        <div class="footer-container">
+            
+            <div class="footer-brand">
+                <a href="#home" class="logo">Café<span>.</span></a>
+                <p>Transformando grãos selecionados em momentos inesquecíveis desde 2026.</p>
+                
+                <div class="social-links">
+                    <a href="#">IG</a>
+                    <a href="#">FB</a>
+                    <a href="#">TW</a>
+                </div>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contato</h3>
+                <p>Rua das Flores, 123 - Centro</p>
+                <p>Porto Alegre, RS - 01234-567</p>
+                <p>contato@cafepremium.com.br</p>
+                <p>(51) 99999-9999</p>
+            </div>
+
+            <div class="footer-hours">
+                <h3>Horário</h3>
+                <p><strong>Seg - Sex:</strong> 07:00 - 20:00</p>
+                <p><strong>Sábado:</strong> 08:00 - 18:00</p>
+                <p><strong>Domingo:</strong> Fechado</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Café Premium. Todos os direitos reservados. Desenvolvido por Daniel Batista.</p>
+        </div>
+    </footer>
+
+<div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2>Seu Pedido</h2>
+            <button class="close-cart" id="close-cart">&times;</button>
+        </div>
+        
+        <div class="cart-items" id="cart-items">
+            </div>
+        
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">R$ 0,00</span>
+            </div>
+            <button class="btn-primary" id="btn-checkout" style="width: 100%; margin-bottom: 10px;">Finalizar no WhatsApp</button>
+            <button class="btn-clear" id="btn-clear-cart">Esvaziar Carrinho</button>
+        </div>
+    </aside>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>

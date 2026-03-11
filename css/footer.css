@@ -1,0 +1,90 @@
+.footer {
+  background-color: #110b06; 
+  color: #e0d8d0;
+  padding-top: 80px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.footer-brand .logo {
+  display: inline-block;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.footer-brand p {
+  line-height: 1.6;
+  margin-bottom: 25px;
+  font-size: 0.95rem;
+}
+
+.social-links {
+  display: flex;
+  gap: 15px;
+}
+
+.social-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: rgba(255, 255, 255, 0.05);
+  color: var(--color-accent);
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 0.9rem;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.social-links a:hover {
+  background-color: var(--color-accent);
+  color: var(--color-primary);
+  transform: translateY(-3px);
+}
+
+.footer-contact h3,
+.footer-hours h3 {
+  color: var(--color-text-light);
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  font-family: var(--font-title);
+}
+
+.footer-contact p,
+.footer-hours p {
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.footer-hours strong {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 25px 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.85rem;
+  color: #888;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    text-align: center;
+  }
+  
+  .social-links {
+    justify-content: center;
+  }
+}

@@ -1,0 +1,96 @@
+:root {
+    --color-primary: #1A110A;
+    --color-secondary: #F9F6F0;
+    --color-accent: #C69C6D;
+    --color-text: #333333;
+    --color-text-light: #FFFFFF;
+
+
+    --font-title: 'Playfair Display', serif;
+    --font-text: 'Lato', sans-serif;
+}
+
+/* CSS Reset */
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--color-secondary);
+    color: var(--color-text);
+    font-family: var(--font-text);
+    line-height: 1.6;
+    -webkit-font-smoothin: antialiased;
+}
+
+img, picture, video, svg {
+    display: block;
+    max-width: 100%;
+}
+
+input, button, textarea, select {
+    font: inherit;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-title);
+    color: var(--color-primary);
+    line-height: 1.2;
+}
+
+/* ======
+   Botões
+   ====== */
+.btn-primary, .btn-secondary {
+  display: inline-block;
+  padding: 12px 32px;
+  border-radius: 30px;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: var(--color-accent);
+  color: var(--color-primary);
+  border: 2px solid var(--color-accent);
+}
+
+.btn-primary:hover {
+  background-color: #d8b083;
+  border-color: #d8b083;
+  transform: translateY(-2px);
+  color: var(--color-primary);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--color-text-light);
+  border: 2px solid var(--color-accent);
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-accent);
+  color: var(--color-primary);
+  transform: translateY(-2px);
+}
